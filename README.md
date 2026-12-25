@@ -10,7 +10,7 @@ I design and build software products for complex systems, combining product stra
 
 | Project | What I am building |
 | --- | --- |
-| **DOVOD Explorer** | An architecture navigator that makes software structure and behavior understandable through models and source-linked evidence. Includes architecture studies of Kilo and UNIX V6. |
+| **[DOVOD Explorer](https://github.com/dovod-explorer)** | An architecture navigator that makes software structure and behavior understandable through models and source-linked evidence. Includes architecture studies of Kilo and UNIX V6. |
 | **ACDEF & CAB** | Frameworks for agentic engineering: governing changes through context, architecture, explicit intent and verifiable evidence. |
 | **Lynx** | A trading terminal and training environment for studying market behavior and decision-making. |
 | **SERP** | A business modeling and strategy workspace connecting performance metrics, scenarios and initiatives. |
