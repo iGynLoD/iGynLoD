@@ -16,6 +16,22 @@ I design and build software products for complex systems, combining product stra
 | **SERP** | A business modeling and strategy workspace connecting performance metrics, scenarios and initiatives. |
 | **Align** | A product management workspace connecting strategy, goals, roadmaps and team decisions. |
 
+## Live project demos
+
+These projects are running on my Selectel infrastructure. The case studies explain what is demonstrated; guest prototypes use fictional data. Private repositories and production data are not published.
+
+| Project | Try it | Case study |
+| --- | --- | --- |
+| **Blackjack Trainer** | [Virtual-chip training](https://139.100.205.57/blackjack/) | [Portfolio](https://alex-mk-projects.alexmakeev81.chatgpt.site/en/games.html) |
+| **PlayBox** | [No-money poker sandbox](https://139.100.205.57/playbox/) | [Portfolio](https://alex-mk-projects.alexmakeev81.chatgpt.site/en/games.html) |
+| **CorrCom** | [Guest communication prototype](http://139.100.205.57/corrcom/) (HTTP; fictional data only) | [Case study](https://alex-mk-projects.alexmakeev81.chatgpt.site/en/projects/corrcom.html) |
+| **Value Stream Navigator** | [Build a sample process](https://139.100.205.57/vsm/) | [Case study](https://alex-mk-projects.alexmakeev81.chatgpt.site/en/projects/value-stream.html) |
+| **Hero Hire** | [Explore fictional talent profiles](https://139.100.205.57/hero-hire/) | [Case study](https://alex-mk-projects.alexmakeev81.chatgpt.site/en/projects/hero-hire.html) |
+| **ExpertVision** | [Explore the fictional expert directory](https://139.100.205.57/expertvision/) | [Case study](https://alex-mk-projects.alexmakeev81.chatgpt.site/en/projects/expertvision.html) |
+| **Age Reframe** | [Explore synthetic health metrics](https://139.100.205.57/age-reframe/demo) | [Case study](https://alex-mk-projects.alexmakeev81.chatgpt.site/en/projects/age-reframe.html) |
+| **RuWebSolutions** | [Services landing page](https://139.100.205.57/ruwebsolutions/) | [Case study](https://alex-mk-projects.alexmakeev81.chatgpt.site/en/projects/ruwebsolutions.html) |
+| **Lynx** | [Product website](https://ru.getlynxterminal.pro/ru/) | [Case study](https://alex-mk-projects.alexmakeev81.chatgpt.site/en/projects/lynx.html) |
+
 ## Long-lived production systems
 
 [**Fleet Operations System — 11 years of development and maintenance**](https://alex-mk-projects.alexmakeev81.chatgpt.site/en/projects/fleet-operations)
