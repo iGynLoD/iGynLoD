@@ -31,6 +31,8 @@ These projects are running on my Selectel infrastructure. The case studies expla
 | **Age Reframe** | [Explore synthetic health metrics](https://139.100.205.57/age-reframe/demo) | [Case study](https://alex-mk-projects.alexmakeev81.chatgpt.site/en/projects/age-reframe.html) |
 | **RuWebSolutions** | [Services landing page](https://139.100.205.57/ruwebsolutions/) | [Case study](https://alex-mk-projects.alexmakeev81.chatgpt.site/en/projects/ruwebsolutions.html) |
 | **Lynx** | [Product website](https://ru.getlynxterminal.pro/ru/) | [Case study](https://alex-mk-projects.alexmakeev81.chatgpt.site/en/projects/lynx.html) |
+| **Functree** | [Interactive function tree](https://139.100.205.57/functree/) (remarks until reload; cloud AI off) | [Case study](https://alex-mk-projects.alexmakeev81.chatgpt.site/en/projects/functree.html) |
+| **NanoForge Map** | [Read-only architecture map and module contracts](https://139.100.205.57/nanoforge-map/) (synthetic data, not the full IDE) | [Case study](https://alex-mk-projects.alexmakeev81.chatgpt.site/en/projects/nanoforge-map.html) |
 
 ## Long-lived production systems
 
