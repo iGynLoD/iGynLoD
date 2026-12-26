@@ -45,7 +45,7 @@ These projects are running on my Selectel infrastructure. The case studies expla
 
 [**Fleet Operations System — 11 years of development and maintenance**](https://alex-mk-projects.alexmakeev81.chatgpt.site/en/projects/fleet-operations)
 
-I developed and maintained an operational information system for a taxi fleet and recently modernized its legacy Excel/VBA and Access workflows into a web-based system. The migration covered five fleets; the reconciliation verified 705 out of 705 checked financial values. The case presents the architecture, transition and verification without exposing customer data or private source code.
+I developed and maintained an operational information system for a taxi fleet and recently modernized its legacy Excel/VBA and Access workflows into a web-based system. The migration covered five fleets; the reconciliation verified 705 out of 705 checked financial values. The case presents the architecture, transition and verification without exposing customer data or private source code. On December 26, 2026, a 30-step Undo feature for report entry (button and Ctrl+Z) was deployed after isolated tests of autosave, two-user conflicts and retry after a lost response.
 
 ## How I work
 
