@@ -33,6 +33,8 @@ These projects are running on my Selectel infrastructure. The case studies expla
 | **Lynx** | [Product website](https://ru.getlynxterminal.pro/ru/) | [Case study](https://alex-mk-projects.alexmakeev81.chatgpt.site/en/projects/lynx.html) |
 | **Functree** | [Interactive function tree](https://139.100.205.57/functree/) (remarks until reload; cloud AI off) | [Case study](https://alex-mk-projects.alexmakeev81.chatgpt.site/en/projects/functree.html) |
 | **NanoForge Map** | [Read-only architecture map and module contracts](https://139.100.205.57/nanoforge-map/) (synthetic data, not the full IDE) | [Case study](https://alex-mk-projects.alexmakeev81.chatgpt.site/en/projects/nanoforge-map.html) |
+| **Mark Tools** | [Audit a built-in fictional sample](https://139.100.205.57/mark-tools/) (six metrics, JSON; no imports or storage) | [Case study](https://alex-mk-projects.alexmakeev81.chatgpt.site/en/projects/mark-tools.html) |
+| **AI Specification Engineer** | [Walk through a sample specification](https://139.100.205.57/ai-spec/) (seven fixed-choice questions, TXT; no free input or cloud AI) | [Case study](https://alex-mk-projects.alexmakeev81.chatgpt.site/en/projects/ai-spec.html) |
 
 ## Long-lived production systems
 
